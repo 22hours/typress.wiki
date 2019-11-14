@@ -1,15 +1,23 @@
-### version 1.x.x
+## version 1.x.x
 - F.A.N실 버전
-#### 1.0.0
+### 1.0
 - 빌드되고, print request, login 감지
-#### 1.1
-- 
+### 1.1
+- GetRealPage에 따른 DB에 지속적으로 반영
+- typress-service에서 CB와 Socket 통신을 통해 값 주고받기
 
-### version 2.x.x
+## version 2.x.x
 - 교내 배포가능 버전
+- Administrator Page 탑재
+- 원활한 installation
 
-### version 3.x.x
+## version 3.x.x
 - typress central server에서 감지.
+- 원격제어
 
-### version 4.x.x
+## version 4.x.x
 - with Data Science
+- Learning Model 
+
+## Etc
+- 스마트키 및 모바일자동 Auth
