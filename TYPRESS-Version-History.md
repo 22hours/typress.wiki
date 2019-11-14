@@ -1,5 +1,6 @@
 ## version 1.x.x
 - F.A.N실 버전
+- 베타테스트 가능(~20.3 겨울방학기간)
 ### 1.0
 - 빌드되고, print request, login 감지
 ### 1.1
