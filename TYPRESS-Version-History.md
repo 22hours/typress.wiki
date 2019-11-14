@@ -1,5 +1,3 @@
-## Welcome to the typress wiki!
-
 ### version 1.x.x
 - F.A.N실 버전
 #### 1.0.0
