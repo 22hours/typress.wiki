@@ -9,12 +9,13 @@
 
 ## version 2.x.x
 - 교내 배포가능 버전
-- Administrator Page 탑재
-- 원활한 installation
+- Administrator Page 탑재(Spring)
+- 원활한 installation(Docker)
 
 ## version 3.x.x
 - typress central server에서 감지.
 - 원격제어
+- OAuth
 
 ## version 4.x.x
 - with Data Science
