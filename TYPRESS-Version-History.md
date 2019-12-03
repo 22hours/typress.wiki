@@ -6,6 +6,10 @@
 ### 1.1
 - GetRealPage에 따른 DB에 지속적으로 반영
 - typress-service에서 CB와 Socket 통신을 통해 값 주고받기
+### 1.2
+- Unhook() 3가지 시나리오에 대한 구현 성공
+- 실질적인 베타테스트 가능해짐.
+
 
 ## version 2.x.x
 - 교내 배포가능 버전
