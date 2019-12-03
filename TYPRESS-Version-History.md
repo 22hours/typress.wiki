@@ -22,6 +22,6 @@
 - Learning Model 
 
 ## Etc
-- 스마트키 및 모바일자동 Auth
+- 스마트키 및 모바일자동 Auth, RFID 카드리더기
 - 서비스 영상
 - 런칭
