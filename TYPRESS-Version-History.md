@@ -11,6 +11,7 @@
 - 교내 배포가능 버전
 - Administrator Page 탑재(Spring)
 - 원활한 installation(Docker)
+  - *상업적인 용도로 배포가능한 환경으로 개발해왔는지?*
 
 ## version 3.x.x
 - typress central server에서 감지.
